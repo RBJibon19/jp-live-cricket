@@ -1,50 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="JP LIVE CRICKET — cricket scores, fixtures and match results.">
-  <title>JP LIVE CRICKET</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b1220;--panel:#131e30;--line:#26364d;--muted:#9aabc1;--green:#20c997;--white:#f7f9fc}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#173b45 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{border-bottom:1px solid var(--line);background:#0b1220dd;position:sticky;top:0;backdrop-filter:blur(12px);z-index:2}
-    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:1.15rem;font-weight:850;letter-spacing:.04em}.brand span{color:var(--green)}
-    nav{display:flex;gap:20px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--white)}
-    .hero{padding:76px 0 48px}.eyebrow{color:var(--green);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
-    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;max-width:760px;margin:14px 0}.hero p{color:var(--muted);max-width:620px;font-size:1.08rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--green);color:#06251d;font-weight:800}.btn.alt{background:transparent;color:var(--white);border:1px solid var(--line)}
-    section{padding:26px 0 48px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}h2{margin:0;font-size:1.55rem}.muted{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,#172438,#111b2b);border:1px solid var(--line);border-radius:16px;padding:20px;min-height:150px}
-    .tag{display:inline-block;color:var(--green);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card h3{margin:9px 0 5px}.card p{margin:0;color:var(--muted)}
-    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
-    @media(max-width:620px){.nav{align-items:flex-start;padding:16px 0;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{padding:54px 0 30px}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b18"><meta name="description" content="JP LIVE CRICKET — live cricket scores, fixtures and match centre.">
+<title>JP LIVE CRICKET</title>
+<style>
+:root{--bg:#071b18;--surface:#102722;--surface2:#16352d;--line:#25483e;--green:#21d19a;--lime:#b8f36b;--text:#f2fff9;--muted:#9bb8ac;--red:#ff6b72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;padding-bottom:82px}
+button{font:inherit;color:inherit}.app{max-width:760px;margin:auto;min-height:100vh;background:linear-gradient(180deg,#0b2821 0,#071b18 300px)}
+.top{padding:18px 18px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1b3a31;position:sticky;top:0;background:#09221df2;backdrop-filter:blur(12px);z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.04em}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,var(--lime),var(--green));display:grid;place-items:center;color:#06251b;font-weight:1000;font-size:17px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.19em}
+.livepill{font-size:11px;color:var(--green);border:1px solid #28775c;border-radius:30px;padding:6px 10px;font-weight:800}
+main{padding:18px}.welcome{display:flex;justify-content:space-between;align-items:end;margin:8px 0 18px}.welcome h1{font-size:25px;line-height:1.15;margin:0}.welcome p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.date{font-size:11px;color:var(--muted);text-align:right}
+.tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 14px;scrollbar-width:none}.tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--surface);padding:9px 15px;border-radius:30px;color:var(--muted);font-weight:700;font-size:12px}.tabs button.active{background:var(--green);color:#06251b;border-color:var(--green)}
+.heading{display:flex;align-items:center;justify-content:space-between;margin:8px 0 12px}.heading h2{font-size:17px;margin:0}.heading span{font-size:11px;color:var(--muted)}
+.card{background:linear-gradient(145deg,#14352c,#0e251f);border:1px solid var(--line);border-radius:17px;padding:16px;margin-bottom:12px}
+.cardtop{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}.tag{color:var(--green);font-weight:900;letter-spacing:.08em}
+.empty{text-align:center;padding:30px 18px}.cricketball{width:54px;height:54px;border-radius:50%;background:#1b493b;margin:0 auto 12px;display:grid;place-items:center;font-size:25px}.empty h3{font-size:15px;margin:0 0 5px}.empty p{font-size:12px;color:var(--muted);margin:0 auto;max-width:280px}
+.quickgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:17px}.quick{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}.quick b{display:block;font-size:13px}.quick span{color:var(--muted);font-size:11px}
+.panel{display:none}.panel.active{display:block}
+.info{font-size:12px;color:var(--muted);background:#102b24;border:1px solid #234b3e;border-radius:12px;padding:12px;margin-top:15px}
+.bottom{position:fixed;bottom:0;left:0;right:0;z-index:8;background:#091f1af5;border-top:1px solid var(--line);padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;backdrop-filter:blur(14px)}
+.bottomin{width:min(760px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.navbtn{border:0;background:transparent;color:var(--muted);font-size:10px;padding:6px 2px;display:grid;justify-items:center;gap:3px}.navbtn .ico{font-size:19px}.navbtn.active{color:var(--green);font-weight:900}
+footer{text-align:center;color:#729286;font-size:10px;padding:20px}
+@media(min-width:700px){main{padding:24px}.welcome h1{font-size:30px}}
+</style>
 </head>
-<body>
-  <header><div class="wrap nav">
-    <a class="brand" href="#">JP <span>LIVE CRICKET</span></a>
-    <nav aria-label="Main navigation"><a href="#matches">Matches</a><a href="#schedule">Schedule</a><a href="#results">Results</a></nav>
-  </div></header>
-  <main class="wrap">
-    <div class="hero">
-      <div class="eyebrow">Your cricket, in one place</div>
-      <h1>Every match.<br><span style="color:var(--green)">Every moment.</span></h1>
-      <p>Welcome to JP LIVE CRICKET — your destination for cricket match updates, fixtures and results.</p>
-      <div class="actions"><a class="btn" href="#matches">Explore matches</a><a class="btn alt" href="#schedule">View schedule</a></div>
-    </div>
-    <section id="matches">
-      <div class="section-head"><h2>Live matches</h2><span class="muted">Live score connection coming next</span></div>
-      <div class="card"><span class="tag">Live centre</span><h3>Match scores will appear here</h3><p>We’ll connect a reliable cricket data source before showing live scores. No made-up scores or results.</p></div>
-    </section>
-    <section id="schedule">
-      <div class="section-head"><h2>Match schedule</h2><span class="muted">Fixtures</span></div>
-      <div class="grid"><div class="card"><span class="tag">Upcoming</span><h3>Upcoming matches</h3><p>Match dates, teams and start times will be shown here.</p></div><div class="card" id="results"><span class="tag">Completed</span><h3>Recent results</h3><p>Final scores and match summaries will be shown here.</p></div></div>
-    </section>
-  </main>
-  <footer><div class="wrap">© <span id="year"></span> JP LIVE CRICKET. All rights reserved.</div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<body><div class="app">
+<header class="top"><div class="brand"><div class="logo">JP</div><div>JP LIVE CRICKET<small>CRICKET • LIVE • EVERYWHERE</small></div></div><div class="livepill">● CRICKET HUB</div></header>
+<main>
+<div class="welcome"><div><h1>ক্রিকেটের সব আপডেট<br>এক জায়গায়</h1><p>স্কোর, ম্যাচ, সূচি ও টুর্নামেন্ট</p></div><div class="date" id="today"></div></div>
+<div class="tabs" id="filters"><button class="active" data-filter="all">সব ম্যাচ</button><button data-filter="live">লাইভ</button><button data-filter="upcoming">আসন্ন</button><button data-filter="completed">শেষ</button></div>
+<section class="panel active" id="home">
+<div class="heading"><h2>ম্যাচ সেন্টার</h2><span>LIVE MATCH CENTRE</span></div>
+<div class="card empty"><div class="cricketball">🏏</div><h3>এখনো লাইভ স্কোর যুক্ত করা হয়নি</h3><p>সঠিক ও আপডেটেড স্কোর দেখাতে পরবর্তী ধাপে ক্রিকেট ডেটা সার্ভিস সংযুক্ত করা হবে।</p></div>
+<div class="quickgrid"><div class="quick"><b>📅 ম্যাচ সূচি</b><span>আসন্ন ম্যাচ দেখুন</span></div><div class="quick"><b>🏆 সিরিজ</b><span>টুর্নামেন্ট ও সিরিজ</span></div><div class="quick"><b>📊 পয়েন্ট টেবিল</b><span>দলের অবস্থান</span></div><div class="quick"><b>📈 পরিসংখ্যান</b><span>খেলোয়াড়ের রেকর্ড</span></div></div>
+<div class="info">নোট: এখানে কোনো বানানো স্কোর দেখানো হচ্ছে না। লাইভ ডেটা চালু হলে ম্যাচগুলো স্বয়ংক্রিয়ভাবে দেখা যাবে।</div>
+</section>
+<section class="panel" id="schedule"><div class="heading"><h2>ম্যাচ সূচি</h2><span>FIXTURES</span></div><div class="card empty"><div class="cricketball">📅</div><h3>সূচির ডেটা অপেক্ষমাণ</h3><p>ডেটা সার্ভিস যুক্ত হলে তারিখ ও সময় অনুযায়ী ম্যাচ সাজানো হবে।</p></div></section>
+<section class="panel" id="series"><div class="heading"><h2>সিরিজ ও টুর্নামেন্ট</h2><span>TOURNAMENTS</span></div><div class="card empty"><div class="cricketball">🏆</div><h3>সিরিজ তালিকা আসছে</h3><p>আন্তর্জাতিক ও ঘরোয়া ক্রিকেটের সিরিজ এখানে থাকবে।</p></div></section>
+<section class="panel" id="stats"><div class="heading"><h2>আরও তথ্য</h2><span>MORE</span></div><div class="card"><h3>পয়েন্ট টেবিল</h3><p style="color:var(--muted);font-size:12px">টুর্নামেন্টভিত্তিক পয়েন্ট টেবিল ডেটা যুক্ত করা হবে।</p></div><div class="card"><h3>খেলোয়াড়ের পরিসংখ্যান</h3><p style="color:var(--muted);font-size:12px">ব্যাটিং, বোলিং ও রেকর্ডের তথ্য এখানে থাকবে।</p></div></section>
+</main><footer>JP LIVE CRICKET · Independent cricket app experience</footer>
+</div>
+<nav class="bottom"><div class="bottomin"><button class="navbtn active" data-page="home"><span class="ico">⌂</span>হোম</button><button class="navbtn" data-page="schedule"><span class="ico">▦</span>সূচি</button><button class="navbtn" data-page="series"><span class="ico">♜</span>সিরিজ</button><button class="navbtn" data-page="stats"><span class="ico">▤</span>আরও</button></div></nav>
+<script>
+const d=new Date();document.getElementById('today').textContent=d.toLocaleDateString('bn-BD',{day:'numeric',month:'short',year:'numeric'});
+function showPage(id){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('#filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+</script></body></html>
