@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="JP LIVE CRICKET — cricket scores, fixtures and match results.">
+  <title>JP LIVE CRICKET</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#131e30;--line:#26364d;--muted:#9aabc1;--green:#20c997;--white:#f7f9fc}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#173b45 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{border-bottom:1px solid var(--line);background:#0b1220dd;position:sticky;top:0;backdrop-filter:blur(12px);z-index:2}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:1.15rem;font-weight:850;letter-spacing:.04em}.brand span{color:var(--green)}
+    nav{display:flex;gap:20px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--white)}
+    .hero{padding:76px 0 48px}.eyebrow{color:var(--green);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;max-width:760px;margin:14px 0}.hero p{color:var(--muted);max-width:620px;font-size:1.08rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--green);color:#06251d;font-weight:800}.btn.alt{background:transparent;color:var(--white);border:1px solid var(--line)}
+    section{padding:26px 0 48px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}h2{margin:0;font-size:1.55rem}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,#172438,#111b2b);border:1px solid var(--line);border-radius:16px;padding:20px;min-height:150px}
+    .tag{display:inline-block;color:var(--green);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card h3{margin:9px 0 5px}.card p{margin:0;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:620px){.nav{align-items:flex-start;padding:16px 0;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{padding:54px 0 30px}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="#">JP <span>LIVE CRICKET</span></a>
+    <nav aria-label="Main navigation"><a href="#matches">Matches</a><a href="#schedule">Schedule</a><a href="#results">Results</a></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Your cricket, in one place</div>
+      <h1>Every match.<br><span style="color:var(--green)">Every moment.</span></h1>
+      <p>Welcome to JP LIVE CRICKET — your destination for cricket match updates, fixtures and results.</p>
+      <div class="actions"><a class="btn" href="#matches">Explore matches</a><a class="btn alt" href="#schedule">View schedule</a></div>
+    </div>
+    <section id="matches">
+      <div class="section-head"><h2>Live matches</h2><span class="muted">Live score connection coming next</span></div>
+      <div class="card"><span class="tag">Live centre</span><h3>Match scores will appear here</h3><p>We’ll connect a reliable cricket data source before showing live scores. No made-up scores or results.</p></div>
+    </section>
+    <section id="schedule">
+      <div class="section-head"><h2>Match schedule</h2><span class="muted">Fixtures</span></div>
+      <div class="grid"><div class="card"><span class="tag">Upcoming</span><h3>Upcoming matches</h3><p>Match dates, teams and start times will be shown here.</p></div><div class="card" id="results"><span class="tag">Completed</span><h3>Recent results</h3><p>Final scores and match summaries will be shown here.</p></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> JP LIVE CRICKET. All rights reserved.</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
